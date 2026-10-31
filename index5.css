@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: orangered;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+header {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    border-bottom: 5px solid red;
+    cursor: pointer;
+}
+
+nav {
+    margin-top: 10px;
+    border-radius: 12px;
+    background-color: #555;
+    padding: 10px;
+    font-size: 14px;
+    color: white;
+    cursor: pointer;
+}
+
+.nav-btn {
+    background-color: #777;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.nav-btn:hover {
+    background-color: #222;
+}
+main {
+    padding: 20px;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+    cursor: pointer;
+}
+
+.nav-btn#theme-toggle {
+    background-color: #007BFF;
+}
+
+.nav-btn#user-profile {
+    background-color: #28A745;
+}
+.nav-btn#theme-toggle:hover {
+    background-color: #0056b3;
+}
+
+.nav-btn#user-profile:hover {
+    background-color: #1e7e34;
+}
+
+.p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333;
+}
+
+h1 {
+    font-size: 32px;
+    color: #333;
+    text-align: center;
+}
+
+h2 {
+    font-size: 24px;
+    color: #333;
+    margin-top: 20px;
+}
+
+h3 {
+    font-size: 18px;
+    color: #333;
+    margin-top: 15px;
+}
+
+aside {
+    background-color: blueviolet;
+    padding: 15px;
+    margin-top: 20px;
+    border-left: 5px solid rgb(188, 12, 12);
+    cursor: pointer;
+}
+
+section {
+    margin-top: 20px;
+}
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}
+footer p {
+    margin: 0;
+}
+
+

@@ -1,0 +1,22 @@
+body {
+    background-color: brown;
+    font-size: Arial;
+    padding: 4px 10px;
+    margin: 6px 8px;
+    border-radius: 10px;
+    border-shadow: all 1.5s ease 0s;
+    border-top: 2rem;
+    border-bottom: solid 2rem;
+}
+
+.btn-primary {
+    background-color: #222;
+    border-color: #222;
+    font-weight: bold;
+}
+.form {
+    background-color: blue;
+    font-style: italic;
+    border-radius: 10px;
+    border-color: blueviolet;
+}

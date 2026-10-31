@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My images</title>
+    <link href="https://fonts.googleapes.com/css/2?
+    family=roboto:wght@400,700&display=wrap" rel="style.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+         body {
+    background-color: orange;
+}
+
+
+
+.search_bar {
+    height: 40px;
+    width: 120px;
+    border-radius: 6px;
+    border: none;
+    padding-left: 30px;
+    margin-right: 18px;
+    font-size: 20px;
+    margin-left: 4px;
+    justify-content: space-between;
+    grid-auto-flow: 40px;
+    flex-basis: 30px;
+    box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.6);
+}
+
+.save_button:hover {
+    background-color: red;
+}   
+
+.search_bar:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.link {
+    background-color: rgb(14, 137, 244);
+    color: white;
+    border: none;
+    height: 36px;
+    width: 80px;
+    border-radius: 18px;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 1px;
+    cursor: pointer;
+    transition: box_shadow 0.1s;
+    color: 0.1.5s;
+}
+.link:hover {
+    background-color: blueviolet;
+}
+
+
+
+.subscribe_button {
+    font-family: Roboto;
+    background-color: rgb(200, 0, 0);
+    color: white;
+    border: none;
+    height: 36px;
+    width: 106px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 8px;
+    transition: opacity 1s;
+    box-shadow: background-color 10px 10px 10px rgba(0, 0, 0, 0.6);
+    color: 0.1s;
+}
+.subscribe_button:hover {
+    background-color: burlywood;
+}
+.join_button{
+    background-color: rgb(32, 224, 112);
+    color: white;
+    border: rgb(6, 95, 212);
+                height: 36px;
+                width: 90px;
+                border-radius: 6px;
+                cursor: pointer;
+                margin: 8px;
+                transition: opacity 1s;
+                padding-left: 10px;
+                padding-right: 16px;
+                padding-top: 1px;
+            }
+
+            .join_button:hover {
+                background-color: blueviolet;
+            }
+
+            .tweet_button {
+                background-color: rgb(14, 137, 244);
+                color: white;
+                border: none;
+                height: 36px;
+                width: 80px;
+                border-radius: 18px;
+                font-weight: bold;
+                font-size: 16px;
+                margin: 1px;
+                cursor: pointer;
+                transition: box_shadow 0.1s;
+                color: 0.1.5s;
+            }
+
+            .tweet_button:hover {
+                background-color: blueviolet;
+            }
+
+            .request_button {
+                background-color: brown;
+                color: white;
+                border: none;
+                height: 42px;
+                width: 90px;
+                border-radius: 18px;
+                font-weight: bold;
+                font-size: 16px;
+                margin: 8px;
+                cursor: pointer;
+                transition: box_shadow 0.2s;
+                color: 0.1.5s;
+            }
+
+            .request_button:hover {
+                background-color: blue;
+            }
+
+            .add_to_cart_button {
+                background-color: rgb(203, 55, 149);
+                color: white;
+                border: none;
+                height: 36px;
+                width: 106px;
+                border-radius: 6px;
+                cursor: pointer;
+                margin: 8px;
+                transition: opacity 1s;
+                box-shadow: background-color 10px 10px 10px rgba(0, 0, 0, 0.6);
+                color: 0.1s;
+            }
+
+            .add_to_cart_button:hover {
+                background-color: blue;
+            }
+
+            .sign_up_button {
+                background-color: rgb(100, 205, 188);
+                color: white;
+                border: none;
+                height: 36px;
+                width: 106px;
+                border-radius: 6px;
+                cursor: pointer;
+                margin: 8px;
+                transition: opacity 1s;
+                box-shadow: background-color 10px 10px 10px rgba(0, 0, 0, 0.6);
+                color: 0.1s;
+            }
+
+            .sign_up_button:hover {
+                background-color: brown;
+            }
+
+            .get_started_button {
+                background-color: rgb(101, 68, 147);
+                color: white;
+                border: none;
+                height: 36px;
+                width: 106px;
+                border-radius: 6px;
+                cursor: pointer;
+                margin: 8px;
+                transition: opacity 1s;
+                box-shadow: background-color 10px 10px 10px rgba(0, 0, 0, 0.6);
+                color: 0.1s;
+            }
+
+            .get_started_button:hover {
+                background-color: aqua;
+            }
+
+            .download_button {
+                background-color: rgb(41, 118, 211);
+                color: white;
+                border: none;
+                height: 36px;
+                width: 106px;
+                border-radius: 6px;
+                cursor: pointer;
+                margin: 8px;
+                transition: opacity 1s;
+                box-shadow: background-color 10px 10px 10px rgba(0, 0, 0, 0.6);
+                color: 0.1s;
+            }
+
+            .link
+
+            .download_button:hover {
+                background-color: brown;
+            }
+
+                .save_button {
+                background-color: rgb(69, 30, 223);
+                color: white;
+                border: none;
+                height: 36px;
+                width: 106px;
+                border-radius: 6px;
+                cursor: pointer;
+                margin: 8px;
+                transition: opacity 1s;
+                box-shadow: background-color 10px 10px 10px rgba(0, 0, 0, 0.6);
+                color: 0.1s;
+                }
+
+                .save_button:hover {
+                    background-color: red;
+                }
+        text.css
+    p {font-family: Roboto;
+        margin-top: 0;
+        margin-bottom: 10px;
+    }
+    .video_title {
+        font-size: 25px;
+        font-weight: bold;
+        text-align: center;
+        width: 250px;
+        justify-content: center;
+        height: 20px;
+        color: rgb(96, 96, 96);
+        color: &middot;
+        margin-top: 25;
+    }
+    
+    .video_stats {
+        background-color: azure;
+        line-height: 26px;
+        margin-left: 5px;
+        margin-bottom: 0px;
+            }
+
+            .video_author {
+                color: rgb(96, 96, 96);
+                font-size: 14px;
+                background-color: aquamarine;
+                margin-bottom: 10px;
+
+            }
+
+            .video_describtion {
+                font-size: 13px;
+                width: 250px;
+                background-color: aquamarine;
+                line-height: 22px;
+                margin-bottom: 8px;
+            }
+
+            .apple_text {
+                margin-bottom: 50px;
+                font-size: 14px;
+                background-color: rgb(227, 65, 64);
+                color: white;
+                text-align: center;
+                padding-top: 18px;
+                padding-bottom: 18px;
+            }
+
+            .span_example {
+                color: red;
+                margin-left: 12px;
+            }
+
+            .span_example:hover {
+                text-decoration: underline;
+            }
+
+            .shop_link {
+                cursor: pointer;
+            }
+
+            .shop_link:hover {
+                text-decoration: underline;
+            }
+        body {
+                background-color: orange;
+            }
+            .button {
+                font-family: Roboto;
+                background-color: rgb(200, 0, 0);
+                color: white;
+                border: none;
+                height: 36px;
+                width: 106px;
+                border-radius: 6px;
+                cursor: pointer;
+                margin: 8px;
+                transition: opacity 1s;
+                box-shadow: background-color 10px 10px 10px rgba(0, 0, 0, 0.6);
+                color: 0.1s;
+            }
+
+            .button:hover {
+                background-color: burlywood;
+            }
+
+            .mimi {
+                background-color: rgb(32, 224, 112);
+                color: white;
+                border: rgb(6, 95, 212);
+                height: 36px;
+                width: 90px;
+                border-radius: 6px;
+                cursor: pointer;
+                margin: 8px;
+                transition: opacity 1s;
+                padding-left: 10px;
+                padding-right: 16px;
+                padding-top: 1px;
+            }
+
+            .mimi:hover {
+                background-color: blueviolet;
+            }
+
+            .p{
+                background-color: rgb(32, 224, 112);
+                color: white;
+                border: rgb(6, 95, 212);
+                height: 36px;
+                width: 90px;
+                border-radius: 6px;
+                cursor: pointer;
+                margin: 8px;
+                transition: opacity 1s;
+                padding-left: 10px;
+                padding-right: 16px;
+                padding-top: 1px;
+            }
+
+            .p:hover {
+                background-color: blueviolet;
+            }
+
+            .link {
+                background-color: rgb(14, 137, 244);
+                color: white;
+                border: none;
+                height: 36px;
+                width: 80px;
+                border-radius: 18px;
+                font-weight: bold;
+                font-size: 16px;
+                margin: 1px;
+                cursor: pointer;
+                transition: box_shadow 0.1s;
+                color: 0.1.5s;
+            }
+
+            .download_button:hover {
+                background-color: brown;
+            }
+
+            .link{
+                background-color: rgb(14, 137, 244);
+                color: white;
+                border: none;
+                height: 36px;
+                width: 150px;
+                border-radius: 18px;
+                font-weight: bold;
+                font-size: 16px;
+                margin: 1px;
+                cursor: pointer;
+                transition: box_shadow 0.1s;
+                color: 0.1.5s;
+            }
+            .link:hover {
+                background-color: blueviolet;
+            }
+            .footer {
+                background-color: white;
+            }
+    </style>
+</head>
+<body>
+     <div class="container">
+    <button class="subscribe_button">SUBSCRIBE</button>
+    <button class="join_button">JOIN</button>
+    <button class="tweet_button">TWEET</button>
+    <button class="request_button">Request</button>
+    <button class="add_to_cart_button">Add to cart</button>
+    <button class="sign_up_button">Sign up</button>
+    <button class="get_started_button">Get started</button>
+    <button class="download_button">Download</button>
+    <button class="save_button">Save</button>
+    <button class="button">Agree & join</button>
+    <button class="link">Link to youtube</button>
+    <a class="link">Link to linkedin</a>
+    <input class="search_bar" type="text" placeholder="Search" id="search-input">
+    <button class="search_button">Search</button>
+    <h1>Text styling action</h1>
+    <p class="video_title">
+        Talking Tech and AI with Google CEO Sundar Pichai!
+    </p> <br><br>
+
+    <P class="video_stats">
+        3.4m views &middot; 6 months ago
+    </P>
+
+    <p class="video_author">
+        Marques Brownlee &#10003;
+    </p>
+
+    <p class="video_describtion">
+        Talking tech and AI on the heels of Google 1/O. Also
+        a daily driver phone reveal fron google's CEO
+        shoutout to Sundar! 
+    </p>
+
+    <p class="apple_text">
+        Shop early for the best selection of holiday favourites.
+        <span class="shop_link">Shop now</span> &#62;
+    </p>
+     Shop early for the ,<strong>best selection</strong> of 
+     <u>holiday</u> favourites.
+     <span class="span_example">Shop now</span> &#62;
+    </p>
+    <button class="text">Hello World</button>
+    <p class="text">This is my paragragh</p>
+    <a href="https://www.youtube.com/">Link to youtube</a>
+    
+
+    <img class="thumbnails" src="https://supersimple.dev/exercise/youtube/thumbnails/thumbnail-1.webp">
+    <img src="https://supersimple.dev/exercise/youtube/thumbnails/thumbnail-2.webp">
+    <img src="https://supersimple.dev/exercise/youtube/thumbnails/thumbnail-3.webp">
+    <img src="https://supersimple.dev/exercise/youtube/thumbnails/thumbnail-5.webp">
+    <img src="https://supersimple.dev/exercise/youtube/thumbnails/thumbnail-7.webp">
+    <img src="https://supersimple.dev/exercise/youtube/thumbnails/thumbnail-8.webp">
+    <img src="https://supersimple.dev/exercise/youtube/thumbnails/thumbnail-9.webp">
+    <img src="https://supersimple.dev/exercise/youtube/thumbnails/thumbnail-11.webp">
+    <img src="https://supersimple.dev/exercise/youtube/thumbnails/thumbnail-12.webp">
+    <img src="https://www.bing.com/ck/a?!&&p=95efc773f9c76188cb0904f0101bc7cd5de5e187b0970086be99d6df22cdb673JmltdHM9MTc3OTY2NzIwMA&ptn
+        =3&ver=2&hsh=4&fclid=01c1bf0a-3d8e-6636-2187-a8413c9c67f8&u=a1L2ltYWdlcy9zZWFyY2g_cT1jdXRlK2NhdHMrcGljdHVyZXMmaWQ9MjY4MEZBQUVDRUMzNDY1Mjk2MTIyOTY3MDNDOTQ4RDI0QTkxQzNFMiZGT1JNPUlRRlJCQQ"> alt="">
+    </div>
+    <P>
+        <footer class="footer">
+            &copy;Smart Innovation Tech 2026 | by Osman Isse
+        </footer>
+    </P>    
+</body>
+</html>

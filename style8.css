@@ -1,0 +1,53 @@
+:root {
+    --main-bg: #fff8f0;
+    --card-bg: #ffffff;
+    --primary-color: #ff7f50;
+    --secondry-color:#333;
+    --accent: #ffe4d6;
+}
+
+body {
+    color: var(--secondry-color);
+    background-color: var(--main-bg);
+    font-family: "Segoe UI", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: var(--primary-color);
+}
+.container {
+    display: flex;
+    gap: 3rem;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 2rem;
+}
+
+.card {
+    background-color:var(--card-bg);
+    padding: 1.5rem;
+    border-radius: 30px;
+    transition: all 0.5s ease 0s;
+    box-shadow: #333;
+    -webkit-box-shadow: 11px 9px 35px -15px rgba(171, 95, 29, 1);
+    -mos-box-shadow: 11px 9px 35px -15 rgba(171, 95, 29, 1);
+    box-shadow: 11px 9px 35px -15px rgba(171, 95, 29, 1);
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card h2 {
+    color: var(--primary-color);
+    margin-top: 0px;
+}
+
+.tag {
+    background-color: var(--accent);
+    padding: 5px 10px;
+    border-radius: 999px;
+    color: var(--primary-color);
+    font-weight: 600;
+}

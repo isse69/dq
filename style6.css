@@ -1,0 +1,114 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.grid-conatianer {
+    display: grid;
+    grid-template-columns: 3 ifr;
+    grid-auto-flow: initial;
+    border-radius: 6px;
+    margin: 6px;
+}
+.pricing-cards {
+    padding: 20px;
+}
+.card {
+    background-color: #fff;
+    border: 6px solid black;
+    border-radius: 8px;
+    border-shadow: 0 6px rgba(0, 0, 0, 0.5);
+    margin: 20px 0;
+    pad: 20px;
+    text-align: center;
+    height: fit-content;
+}
+
+.card .price {
+    font-size: 1.2rem;
+    color: #555;
+    margin: 10px 0;
+}
+
+.card ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.card ul li {
+    margin: 10px 0;
+    color: #666;
+}
+
+.card button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 2em;
+}
+
+.card button:hover {
+    background-color: #0056b3;
+}
+
+/*Flex box*/
+
+.pricing-cards {
+    display: flex;
+    gap: 2rem;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+    flex-shrink: initial;
+    align-items: stretch;
+    flex-grow: inherit;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+li {
+    margin: 8px 0;
+}
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: scale(0.05);
+    background-color: #f0ecec;
+}
+
+.card :active {
+    background-color: #f0ecec;
+}
+
+button:active {
+    background-color: #005dc0;
+}
+button::after {
+    content: "⭐";
+}
+
+button::before {
+    content: "⭐";
+}
+.button:hover {
+    background-color: blue;
+}

@@ -1,0 +1,105 @@
+.grid-container {
+    display: grid;
+    grid-template-areas: 
+    "header header"
+    "asidebar main-content"
+    "footer footer";
+    grid-template-rows: auto 1fr auto;
+    grid-template-columns: 200px 1fr;
+    height: 100vh;
+}
+
+.header {
+    grid-area: header;
+    background-color: orange;
+    padding: 1rem;
+    text-align: center;
+}
+
+.nav {
+    display: flex;
+    background-color--primary-color: #3498db;
+    border-radius: 8px;
+    border-bottom: solid green;
+    border-top: solod white;
+}
+
+.nav ul {
+    background-color: black;
+    border-bottom: solid green;
+    border-top: solid white;
+    border-radius: 8px;
+    padding: 6px;
+    margin: 6px;
+}
+
+.header nav ul li {
+    background-color: black;
+    border-top-left-radius: grey;
+    padding-bottom: green;
+    display: grid;
+}
+
+.nav ul li {
+    background-color: black;
+    display: flex;
+    border-bottom: red;
+}
+
+@media (min-width:1000px) {
+    .box{
+        background-color: lawngreen;
+    }
+    
+}
+
+.main-content {
+    grid-area: main-content;
+    background-color: #f6f6;
+    padding: 1rem;
+}
+
+.box {
+    width: 100px;
+    height: 200px;
+}
+
+.box--green {
+    background-color: red;
+}
+
+.box--blue {
+    background-color: blue;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: blue;
+    border-radius: 6px;
+    border-bottom: #f9f963;
+    border-top: solid black;
+    height: max-content;
+    padding: 1rem;
+}
+
+
+.footer {
+    grid-area: footer;
+    background-color: #f9f963;
+    padding: 1rem;
+    text-align: center;
+}
+
+.button {
+    background-color: blue;
+}
+
+button:hover {
+    background-color: aqua;
+    font-weight: 20px;
+    font-size: white;
+    border-radius: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    transform: scale(1.3);
+    transition: all 1s ease os;
+}
